@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Crop market prices. Data: WFP/HDX live API, 226 Kenyan markets.
 
-**Live app:** https://mazaointel.streamlit.app  
+**Live app:** https://juamazao.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
